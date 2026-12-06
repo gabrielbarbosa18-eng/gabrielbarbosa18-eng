@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**gabrielbarbosa18-eng/gabrielbarbosa18-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 👋 Olá, eu sou o Gabriel Barbosa — Achei Variedades 🔥
+Achadinhos da Shopee e do Mercado Livre, com ofertas e cupons todos os dias. Preço baixo de verdade, sem enrolação.
+## 📲 Entre no canal no WhatsApp — é grátis!
+👉 https://whatsapp.com/channel/0029VbDBiJg8V0tw7hld2d2Y
+## 🛍️ Ofertas de hoje
+👉 https://achados.me/lojashopee
+## 📱 Onde me encontrar
+- 💬 WhatsApp: https://whatsapp.com/channel/0029VbDBiJg8V0tw7hld2d2Y
+- ▶️ YouTube: https://www.youtube.com/@GabrielB2026
+- 📸 Instagram: https://www.instagram.com/achei.variedades_
+- 🐦 X: https://x.com/AcheiVariedade
+- 🎵 TikTok: https://www.tiktok.com/@achei.variedades.br
+- 🧵 Threads: https://www.threads.com/@achei.variedades_
+- 👍 Facebook: https://www.facebook.com/61596644131416
